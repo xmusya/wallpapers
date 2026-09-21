@@ -22,7 +22,7 @@ A repo of wallpaper collections sorted by color(Black, blue, green, etc.)
 - [Minecraft](https://minecraft.net) 
 - [LineageOS](https://lineageos.org)
 - [Google Pixel](https://google.com) [got it from here](https://www.androidauthority.com/google-pixel-wallpapers-download-3018358/)
-- [Xioami HyperOS/MIUI](https://www.mi.com}
+- [Xioami HyperOS/MIUI](https://www.mi.com)
 
 (MacOs, Windows, Fedora, Minecraft are handpicked)
 
