@@ -2,6 +2,7 @@
 
 A repo of wallpaper collections sorted by color(Black, blue, green, etc.)
 
+
 # Scripts
 - **`colorsort.py`**: Analyzes wallpapers using Pillow and HSV color space, sorting them into color folders.
   - Automatically routes vertical/portrait images into `vertical/` subfolders.
@@ -23,6 +24,7 @@ A repo of wallpaper collections sorted by color(Black, blue, green, etc.)
 - [LineageOS](https://lineageos.org)
 - [Google Pixel](https://google.com) [got it from here](https://www.androidauthority.com/google-pixel-wallpapers-download-3018358/)
 - [Xioami HyperOS/MIUI](https://www.mi.com)
+- [AngelOS](https://github.com/MixaDoDs/AngelOS-Dotfiles)
 
 (MacOs, Windows, Fedora, Minecraft are handpicked)
-
+(sorry if i didnt include everyone)
